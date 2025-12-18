@@ -1,0 +1,35 @@
+* { box-sizing: border-box; font-family: Arial, sans-serif; }
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #1e3cff, #050b2e);
+  color: #fff;
+}
+.page { display: none; min-height: 100vh; }
+.page.active { display: flex; justify-content: center; align-items: center; }
+.container { width: 90%; max-width: 380px; text-align: center; }
+.icon { width: 120px; margin: 20px auto; display: block; }
+h1 { font-size: 24px; margin: 20px 0; }
+.question { margin-bottom: 20px; }
+button {
+  width: 100%; padding: 14px; margin-top: 12px;
+  border: none; border-radius: 12px;
+  font-size: 16px; cursor: pointer;
+}
+.primary { background: linear-gradient(#2a7bff, #1456ff); color: #fff; }
+.secondary { background: rgba(255,255,255,.15); color: #fff; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+footer { font-size: 12px; opacity: .7; margin-top: 30px; }
+.card {
+  background: rgba(255,255,255,.08);
+  padding: 20px; border-radius: 16px;
+}
+ul { list-style: none; padding: 0; text-align: left; }
+li { margin: 10px 0; }
+.check { display: flex; gap: 10px; margin: 20px 0; align-items: center; }
+.plans { display: flex; gap: 12px; }
+.plan {
+  flex: 1; background: rgba(255,255,255,.08);
+  padding: 16px; border-radius: 14px;
+}
+.price { font-size: 24px; font-weight: bold; }
+.small { font-size: 12px; opacity: .8; margin-top: 10px; }

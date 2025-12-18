@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plataforma Restrita</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<section id="age" class="page active">
+  <div class="container">
+
+    <!-- SVG 18+ -->
+    <svg class="icon" viewBox="0 0 200 200">
+      <circle cx="100" cy="100" r="85" fill="#0b1b3f" stroke="#ff2a2a" stroke-width="14"/>
+      <line x1="40" y1="160" x2="160" y2="40" stroke="#ff2a2a" stroke-width="14"/>
+      <text x="100" y="85" text-anchor="middle" fill="#fff" font-size="32" font-weight="bold">UNDER</text>
+      <text x="100" y="125" text-anchor="middle" fill="#fff" font-size="56" font-weight="bold">18</text>
+    </svg>
+
+    <h1>Plataforma restrita<br>para maiores de 18 anos</h1>
+    <p class="question">Você tem mais de 18 anos?</p>
+
+    <button class="primary" onclick="confirmAge(true)">SIM, TENHO 18+</button>
+    <button class="secondary" onclick="confirmAge(false)">NÃO, SAIR</button>
+
+    <footer> Aviso legal | Termos de uso | Política de privacidade </footer>
+  </div>
+</section>
+
+<section id="intro" class="page">
+  <div class="container">
+    <h1>Conteúdo exclusivo<br>para adultos</h1>
+
+    <div class="card">
+      <ul>
+        <li>🎬 Vídeos adultos exclusivos</li>
+        <li>🔞 Conteúdo sensual e interativo</li>
+        <li>💬 Interação com perfis</li>
+        <li>🔒 Ambiente seguro e privado</li>
+      </ul>
+
+      <p class="small">Este site contém material adulto destinado apenas a maiores de 18 anos.</p>
+
+      <label class="check">
+        <input type="checkbox" id="agree" onchange="checkAgreement()">
+        Concordo com o conteúdo
+      </label>
+
+      <button id="goSub" class="primary" disabled onclick="goTo('plans')">
+        CONTINUAR PARA ASSINATURA
+      </button>
+    </div>
+  </div>
+</section>
+
+<section id="plans" class="page">
+  <div class="container">
+
+    <!-- SVG Shield -->
+    <svg class="icon" viewBox="0 0 200 200">
+      <path d="M100 10 L180 40 V100 C180 140 100 190 100 190 C100 190 20 140 20 100 V40 Z" fill="#1e6bff"/>
+      <polyline points="60,100 90,130 140,70" fill="none" stroke="#fff" stroke-width="12"/>
+    </svg>
+
+    <div class="plans">
+      <div class="plan">
+        <h2>1 Semana</h2>
+        <p class="price">R$ 7,99</p>
+        <button onclick="pay(1)">ASSINAR AGORA</button>
+        <small>Pagamento seguro</small>
+      </div>
+
+      <div class="plan">
+        <h2>1 Mês</h2>
+        <p class="price">R$ 14,99</p>
+        <button onclick="pay(2)">ASSINAR AGORA</button>
+        <small>Pagamento seguro</small>
+      </div>
+    </div>
+
+    <p class="small">Cancelamento fácil a qualquer momento</p>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
